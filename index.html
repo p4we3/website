@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paweł Gawron — Senior Software Developer</title>
+  <meta name="description" content="Paweł Gawron — Senior Software Developer at i4B, Koszalin, Poland. C#, SQL, PostgreSQL.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paweł Gawron">
+  <meta property="og:description" content="Senior Software Developer at i4B. C#, SQL, PostgreSQL.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23e8e8e8'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #000;
+      --fg: #e8e8e8;
+      --dim: #6e6e6e;
+      --line: #161616;
+      --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color-scheme: dark;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { background: var(--bg); }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      width: 100%;
+      max-width: 640px;
+      margin: auto;
+      padding: 112px 24px 96px;
+      animation: in .8s ease both;
+    }
+
+    header { margin-bottom: 80px; }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+    }
+
+    .role { margin-top: 10px; color: var(--dim); }
+
+    section {
+      display: grid;
+      grid-template-columns: 136px 1fr;
+      gap: 24px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      padding-top: 3px;
+      color: var(--dim);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: .04em;
+    }
+
+    .item + .item { margin-top: 18px; }
+
+    .sub { color: var(--dim); }
+
+    .meta {
+      margin-top: 2px;
+      color: var(--dim);
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    ul { list-style: none; }
+
+    .inline li { display: inline; }
+    .inline li + li::before { content: " · "; color: var(--dim); }
+
+    a {
+      color: var(--fg);
+      text-decoration: none;
+      border-bottom: 1px solid #333;
+      transition: border-color .2s ease;
+    }
+    a:hover, a:focus-visible { border-color: var(--fg); outline: none; }
+
+    footer {
+      margin-top: 80px;
+      color: var(--dim);
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    ::selection { background: var(--fg); color: var(--bg); }
+
+    @keyframes in {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      main { animation: none; }
+    }
+
+    @media (max-width: 560px) {
+      main { padding: 72px 20px 64px; }
+      header { margin-bottom: 56px; }
+      h1 { font-size: 28px; }
+      section { grid-template-columns: 1fr; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Paweł Gawron</h1>
+      <p class="role">Senior Software Developer at i4B · Koszalin, Poland</p>
+    </header>
+
+    <section>
+      <h2>about</h2>
+      <p>Building software at i4B since 2016 and at my own company since 2020, working with C#, SQL and PostgreSQL.</p>
+    </section>
+
+    <section>
+      <h2>experience</h2>
+      <div>
+        <div class="item">
+          <p>Paweł Gawron</p>
+          <p class="sub">Own company</p>
+          <p class="meta">2020 — present</p>
+        </div>
+        <div class="item">
+          <p>i4B sp. z o.o.</p>
+          <p class="sub">Software Developer</p>
+          <p class="meta">2016 — present · Koszalin</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>education</h2>
+      <div>
+        <div class="item">
+          <p>Koszalin University of Technology</p>
+          <p class="sub">BEng, Computer Science</p>
+          <p class="meta">2013 — 2017</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>skills</h2>
+      <ul class="inline">
+        <li>C#</li>
+        <li>SQL</li>
+        <li>PostgreSQL</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>certifications</h2>
+      <ul>
+        <li>AI_devs 3 Agents Reloaded</li>
+        <li>Angular In Space</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>contact</h2>
+      <ul class="inline">
+        <li><a href="mailto:gawron.pawel.it@gmail.com">gawron.pawel.it@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/pawe%C5%82-gawron-a39685139/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+
+    <footer>© <span id="year">2026</span> Paweł Gawron</footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
